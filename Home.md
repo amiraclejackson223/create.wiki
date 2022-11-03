@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html> lang="en-US">
+<html> l<ang="en-US">
 <head>
 <link rel=stylesheet" href=content/mystyle.css'>
   <head>
